@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+    --font-titulos: 'Lora', serif;
+    --font-texto: 'Plus Jakarta Sans', sans-serif;
+    --bg:#F8F5F0;
+    --color-principal:#EAE3D5;
+    --colo-boton:#4A6B41;
+    --color-titulo:#2B2118;
+    --color-secundario:#9E5A32;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+main{
+    flex-grow: 1;
+}
+
