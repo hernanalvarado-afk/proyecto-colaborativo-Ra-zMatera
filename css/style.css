@@ -20,3 +20,19 @@ main{
     flex-grow: 1;
 }
 
+/* estilo para el navbar */
+
+    .login{
+        background-color: var(--color-principal);
+        border-radius: 50%;
+        color: var(--color-titulo);
+    }
+
+    .bolsa{
+        border-radius: 30px;
+        padding: 2px 8px ;
+        background-color: var(--color-principal);
+        color: var(--color-titulo);
+        letter-spacing: 5px;
+
+    }
