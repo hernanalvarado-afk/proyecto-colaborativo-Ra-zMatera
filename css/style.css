@@ -33,6 +33,11 @@ footer{
         padding: 6px 12px;
         border-radius: 50%;
         border: 2px solid var(--color-titulo);
+
+        &:hover{
+            background-color: var(--color-titulo);
+            color: var(--color-principal);
+        }
     }
 }
 
