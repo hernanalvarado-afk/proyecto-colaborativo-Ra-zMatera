@@ -24,14 +24,17 @@
     <title>Raiz Matera</title>
   </head>
   <body>
-  </head>
-  <body>
     <!-- NAVBAR  -->
     <header>
       <nav class="navbar navbar-expand-lg" data-bs-theme="light">
         <div class="container-fluid flex-nowrap">
-          <a class="navbar-brand raiz-matera d-flex align-items-center gap-2" href="./index.html">
-            <span class="hoja"><i class="bi bi-feather"></i></span> Raíz Matera</a>
+          <a
+            class="navbar-brand raiz-matera d-flex align-items-center gap-2"
+            href="./index.html"
+          >
+            <span class="hoja"><i class="bi bi-feather"></i></span> Raíz
+            Matera</a
+          >
 
           <div class="d-flex align-items-center gap-3 mx-2">
             <div class="fs-4 d-flex gap-3">
@@ -50,7 +53,8 @@
               data-bs-target="#navbarSupportedContent"
               aria-controls="navbarSupportedContent"
               aria-expanded="false"
-              aria-label="Toggle navigation">
+              aria-label="Toggle navigation"
+            >
               <span class="navbar-toggler-icon"></span>
             </button>
           </div>
@@ -58,11 +62,15 @@
       </nav>
       <div
         class="collapse navbar-collapse d-lg-block"
-        id="navbarSupportedContent">
+        id="navbarSupportedContent"
+      >
         <section
-          class="container d-flex flex-column flex-lg-row justify-content-center mb-3 gap-2 gap-lg-4 px-3">
+          class="container d-flex flex-column flex-lg-row justify-content-center mb-3 gap-2 gap-lg-4 px-3"
+        >
           <button type="button" class="btn btn-light botones">inicio</button>
-          <button type="button" class="btn btn-light botones">Materas y Termos</button>
+          <button type="button" class="btn btn-light botones">
+            Materas y Termos
+          </button>
           <button type="button" class="btn btn-light botones">Mates</button>
           <button type="button" class="btn btn-light botones">Bombillas</button>
           <button type="button" class="btn btn-light botones">Ubicación</button>
@@ -70,8 +78,108 @@
       </div>
     </header>
     <!-- FIN DEL NAVBAR -->
-    <main></main>
-      <footer class="pb-4 pt-3 footer">
+    <main>
+      <section class="seccion-preguntasfrec">
+        <h2 class="text-center apartadopreguntas">Preguntas frecuentes</h2>
+        <article class="contenedor-acordeon">
+          <div class="accordion" id="accordionExample">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseOne"
+                  aria-expanded="true"
+                  aria-controls="collapseOne"
+                >
+                  Cuáles son los medios de pago?
+                </button>
+              </h2>
+              <div
+                id="collapseOne"
+                class="accordion-collapse collapse show"
+                data-bs-parent="#accordionExample"
+              >
+                <div class="accordion-body">
+                Aceptamos tarjetas de crédito y débito a través de Mercado Pago, transferencias bancarias (con un 10% de descuento) y efectivo si retirás por nuestro punto de entrega.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseTwo"
+                  aria-expanded="false"
+                  aria-controls="collapseTwo"
+                >
+                  Hacen envíos?
+                </button>
+              </h2>
+              <div
+                id="collapseTwo"
+                class="accordion-collapse collapse"
+                data-bs-parent="#accordionExample"
+              >
+                <div class="accordion-body">
+                  ¡Sí! Realizamos envíos a todo el país mediante Correo Argentino y Andreani. Si estás en la ciudad, también contamos con envíos en el día por motomensajería.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseThree"
+                  aria-expanded="false"
+                  aria-controls="collapseThree"
+                >
+                  Cuánto tardan en despachar?
+                </button>
+              </h2>
+              <div
+                id="collapseThree"
+                class="accordion-collapse collapse"
+                data-bs-parent="#accordionExample"
+              >
+                <div class="accordion-body">
+                 Preparamos y despachamos tu pedido dentro de las 24 a 48 horas hábiles una vez que se acredita el pago. (Nota: Si pediste un mate grabado o personalizado, puede demorar hasta 4 días hábiles).
+                </div>
+              </div>
+            </div>
+             <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseFour"
+                  aria-expanded="false"
+                  aria-controls="collapseFour"
+                >
+                  Cómo sigo el estado de mi pedido?
+                </button>
+              </h2>
+              <div
+                id="collapseFour"
+                class="accordion-collapse collapse show"
+                data-bs-parent="#accordionExample"
+              >
+                <div class="accordion-body">
+                  Apenas despachemos tu paquete, te vamos a mandar un mail con el código de seguimiento y el link directo del correo para que veas por dónde viene en tiempo real.
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+    <footer class="pb-4 pt-3 footer">
       <section class="container">
         <div class="row">
           <div class="col-12 col-md-4 col-lg-4">
@@ -101,8 +209,12 @@
             <p class="text-center fs-6">Lunes a sábados de 10:00 a 19:30 hs</p>
           </div>
           <div class="col-12 col-md-4 col-lg-4 d-flex flex-column gap-3">
-            <h3 class="text-center text-md-end text-lg-end fs-5">Síguenos en nuestras redes</h3>
-            <div class="contenedor d-flex gap-4 justify-content-center justify-content-md-end justify-content-lg-end">
+            <h3 class="text-center text-md-end text-lg-end fs-5">
+              Síguenos en nuestras redes
+            </h3>
+            <div
+              class="contenedor d-flex gap-4 justify-content-center justify-content-md-end justify-content-lg-end"
+            >
               <i class="bi bi-instagram icono fs-5 iconos"></i>
               <i class="bi bi-facebook icono fs-5 iconos"></i>
               <i class="bi bi-tiktok iconos"></i>

@@ -20,6 +20,26 @@ body{
 
 main {
   flex-grow: 1;
+/* seccion de preguntas frecuentes */
+  .seccion-preguntasfrec{
+    padding: 80px 30px 20px 30px;
+    font-family: var(--font-texto);
+    .apartadopreguntas{
+        font-weight: 700;
+        color: var(--color-titulo);
+        font-family: var(--font-titulos);
+        padding-bottom: 10px;
+        border-bottom: 2px solid var(--color-titulo);
+    }
+    .accordion-body{
+        background-color: var(--color-secundario);      
+    }
+    .accordion-button{
+            background-color: var(--colo-boton) !important;
+            color: var(--color-principal) !important;
+        }
+  }
+  /* fin de seccion preguntas frecuentes */
 }
 
 footer {
