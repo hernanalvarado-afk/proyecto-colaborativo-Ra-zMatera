@@ -14,6 +14,8 @@ body{
     display: flex;
     flex-direction: column;
     height: 100vh;
+    background-color: var(--bg);
+
 }
 
 main{
@@ -22,11 +24,22 @@ main{
 
 /* estilo para el navbar */
 
-.nav{
+header{
     background-color: var(--bg);
+    border-bottom: 1px solid black;
 }
+.hoja{
+    background-color: #4A6B41;
+    border-radius: 50%;
+    padding: 10px;
+}
+
+/* .nav{
+    background-color: var(--bg);
+} */
  .raiz-matera{
     font-family: var(--font-titulos);
+    color: var(--color-titulo);
  }
     .login{
         background-color: var(--color-principal);
