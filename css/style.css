@@ -24,10 +24,18 @@ footer{
     background-color: var(--color-principal);
     color: var(--color-titulo);
     font-family: var(--font-texto);
+    .espacioemail{
+        background-color: var(--color-titulo);
+        border-radius: 10px;
+    }
     .botonenviar{
         background-color: var(--colo-boton);
         color: var(--color-principal);
         border-radius: 10px;
+        &:hover{
+            background-color: var(--color-secundario);
+            color: var(--bg);
+        }
     }
     .iconos{
         padding: 6px 12px;
