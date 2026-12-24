@@ -10,10 +10,12 @@
   --color-secundario: #9e5a32;
 }
 
-body {
-  display: flex;
-  flex-direction: column;
-  height: 100vh;
+body{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    background-color: var(--bg);
+
 }
 
 main {
@@ -66,3 +68,50 @@ footer {
     
   
 }
+/* estilo para el navbar */
+
+header{
+    background-color: var(--bg);
+    border-bottom: 1px solid black;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+.hoja{
+    background-color: #4A6B41;
+    border-radius: 50%;
+    padding: 10px;
+}
+ .raiz-matera{
+    font-family: var(--font-titulos);
+    color: var(--color-titulo);
+ }
+
+ .raiz-matera:hover {
+  color: #000000 !important;
+}
+    .login{
+        background-color: var(--color-principal);
+        border-radius: 50%;
+        color: var(--color-titulo);
+    }
+
+    .bolsa{
+        border-radius: 30px;
+        padding: 2px 8px ;
+        background-color: var(--color-principal);
+        color: var(--color-titulo);
+        letter-spacing: 5px;
+
+    }
+.botones{
+    background-color: var(--color-principal);
+    border-radius: 20px;
+    font-family: var(--font-texto);
+}
+
+.botones:hover{
+    background-color: var(--colo-boton);
+    color: var(--color-principal);
+}
+/* FIN DEL ESTILO PARA EL NAVBAR */
