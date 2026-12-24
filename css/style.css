@@ -1,51 +1,67 @@
-@import url('https://fonts.googleapis.com/css2?family=Lora:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Lora:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap");
 
 :root {
-    --font-titulos: 'Lora', serif;
-    --font-texto: 'Plus Jakarta Sans', sans-serif;
-    --bg:#F8F5F0;
-    --color-principal:#EAE3D5;
-    --colo-boton:#4A6B41;
-    --color-titulo:#2B2118;
-    --color-secundario:#9E5A32;
+  --font-titulos: "Lora", serif;
+  --font-texto: "Plus Jakarta Sans", sans-serif;
+  --bg: #f8f5f0;
+  --color-principal: #eae3d5;
+  --colo-boton: #4a6b41;
+  --color-titulo: #2b2118;
+  --color-secundario: #9e5a32;
 }
 
-body{
-    display: flex;
-    flex-direction: column;
-    height: 100vh;
+body {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
 }
 
-main{
-    flex-grow: 1;
+main {
+  flex-grow: 1;
 }
 
-footer{
-    background-color: var(--color-principal);
-    color: var(--color-titulo);
-    font-family: var(--font-texto);
-    .espacioemail{
-        background-color: var(--color-titulo);
-        border-radius: 10px;
+footer {
+  background-color: var(--color-principal);
+  color: var(--color-titulo);
+  font-family: var(--font-texto);
+  .espacioemail {
+    background-color: var(--color-titulo);
+    border-radius: 10px;
+  }
+  .botonenviar {
+    background-color: var(--colo-boton);
+    font-weight: 400;
+    color: var(--color-principal);
+    border-radius: 10px;
+    transition: 0.2s ease;
+    &:hover {
+      background-color: var(--color-secundario);
+      color: var(--bg);
+      box-shadow: 4px 12px 20px var(--color-titulo);
+      transform: translateY(-5px);
     }
-    .botonenviar{
-        background-color: var(--colo-boton);
-        color: var(--color-principal);
-        border-radius: 10px;
-        &:hover{
-            background-color: var(--color-secundario);
-            color: var(--bg);
-        }
-    }
-    .iconos{
-        padding: 6px 12px;
-        border-radius: 50%;
-        border: 2px solid var(--color-titulo);
+  }
+  .iconos {
+    padding: 6px 12px;
+    border-radius: 50%;
+    border: 2px solid var(--color-titulo);
+    transition: 0.2s ease;
 
-        &:hover{
-            background-color: var(--color-titulo);
-            color: var(--color-principal);
-        }
+    &:hover {
+      background-color: var(--color-titulo);
+      color: var(--color-principal);
+      transform: translateY(-5px);
     }
+  }
+  /* le quita los hover a las tablets y celulares */
+    @media (width <= 991px) {
+      .botonenviar:hover {
+        box-shadow: none;
+        transform: none;
+      }
+      .iconos:hover {
+        transform: none;
+      }
+    }
+  
 }
-
