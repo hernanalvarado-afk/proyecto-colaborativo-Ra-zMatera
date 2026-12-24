@@ -22,6 +22,10 @@ main{
 
 /* estilo para el navbar */
 
+.nav{
+    background-color: var(--bg);
+}
+
     .login{
         background-color: var(--color-principal);
         border-radius: 50%;
