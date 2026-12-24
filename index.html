@@ -1,27 +1,81 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es" data-bs-theme="dark">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Un trabajo colaborativo en github, pagian de mates ">
-    <meta name="keywords" content="github, git, bootstrap, proyecto">
-    <meta name="author" content="Sofía Rocha, Flor Gómez, Hernán Alvarado ">
-    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
-     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Un trabajo colaborativo en github, pagian de mates "
+    />
+    <meta name="keywords" content="github, git, bootstrap, proyecto" />
+    <meta name="author" content="Sofía Rocha, Flor Gómez, Hernán Alvarado " />
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
       integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
-      crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
+    />
     <link rel="stylesheet" href="./css/style.css" />
-    <title></title>
-</head>
-<body>
-    <header></header>
+    <title>Raiz Matera</title>
+  </head>
+  <body>
+
+    <!-- NAVBAR  -->
+    <header>
+      <nav class="navbar navbar-expand-lg" data-bs-theme="light">
+        <div class="container-fluid flex-nowrap">
+          <a class="navbar-brand raiz-matera d-flex align-items-center gap-2" href="./index.html">
+            <span class="hoja"><i class="bi bi-feather"></i></span> Raíz Matera</a>
+
+          <div class="d-flex align-items-center gap-3 mx-2">
+            <div class="fs-4 d-flex gap-3">
+              <button class="login border-0">
+                <i class="bi bi-person"></i>
+              </button>
+              <button class="bolsa d-flex border-0">
+                <i class="text-success bi bi-bag"></i><span>0</span>
+              </button>
+            </div>
+
+            <button
+              class="navbar-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navbarSupportedContent"
+              aria-controls="navbarSupportedContent"
+              aria-expanded="false"
+              aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+          </div>
+        </div>
+      </nav>
+      <div
+        class="collapse navbar-collapse d-lg-block"
+        id="navbarSupportedContent">
+        <section
+          class="container d-flex flex-column flex-lg-row justify-content-center mb-3 gap-2 gap-lg-4 px-3">
+          <button type="button" class="btn btn-light botones">inicio</button>
+          <button type="button" class="btn btn-light botones">Materas y Termos</button>
+          <button type="button" class="btn btn-light botones">Mates</button>
+          <button type="button" class="btn btn-light botones">Bombillas</button>
+          <button type="button" class="btn btn-light botones">Ubicación</button>
+        </section>
+      </div>
+    </header>
+    <!-- FIN DEL NAVBAR -->
+
     <main></main>
     <footer></footer>
-     <script
+    <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
       integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
-      crossorigin="anonymous">
-    </script>
-</body>
+      crossorigin="anonymous"
+    ></script>
+  </body>
 </html>
