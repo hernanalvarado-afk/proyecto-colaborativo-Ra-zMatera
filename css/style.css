@@ -25,7 +25,9 @@ main{
 .nav{
     background-color: var(--bg);
 }
-
+ .raiz-matera{
+    font-family: var(--font-titulos);
+ }
     .login{
         background-color: var(--color-principal);
         border-radius: 50%;
@@ -40,3 +42,8 @@ main{
         letter-spacing: 5px;
 
     }
+.botones{
+    background-color: var(--color-principal);
+    border-radius: 20px;
+    font-family: var(--font-texto);
+}
