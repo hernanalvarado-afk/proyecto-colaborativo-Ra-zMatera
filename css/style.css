@@ -29,5 +29,10 @@ footer{
         color: var(--color-principal);
         border-radius: 10px;
     }
+    .iconos{
+        padding: 6px 12px;
+        border-radius: 50%;
+        border: 2px solid var(--color-titulo);
+    }
 }
 
