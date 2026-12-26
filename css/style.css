@@ -170,7 +170,17 @@ header{
 
 @media(width >=300px){
   .carrousel{
-    height: 30vh;
+    height: 25vh;
+  }
+    img{
+      height: 40vh;
+    }
+}
+
+/* media par tablet */
+@media(width >=768px){
+  .carrousel{
+    height: 17vh;
   }
     img{
       height: 50vh;
