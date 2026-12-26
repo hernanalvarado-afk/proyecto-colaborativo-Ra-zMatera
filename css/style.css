@@ -20,6 +20,22 @@ body{
 
 main {
   flex-grow: 1;
+
+/* seccion banner */
+.carrousel{
+    background-color: color-mix(in srgb, var(--color-titulo)40%, transparent);
+.edición{
+  background-color: var(--color-secundario);
+}
+.Titulo-set{
+  font-family: var(--font-titulos);
+  font-size: 2rem;
+  color: var(--color-principal);
+  letter-spacing: 2px;
+  font-weight: 800;
+}
+ }
+
 /* seccion de preguntas frecuentes */
   .seccion-preguntasfrec{
     padding: 80px 30px 20px 30px;
@@ -135,3 +151,23 @@ header{
     color: var(--color-principal);
 }
 /* FIN DEL ESTILO PARA EL NAVBAR */
+
+/* media pc */
+@media(width >=992px) {
+    img{
+      height: 75vh;
+      object-fit: cover;
+    }
+
+}
+
+/* media celular*/
+
+@media(width >=300px){
+  .carrousel{
+    height: 30vh;
+  }
+    img{
+      height: 50vh;
+    }
+}
