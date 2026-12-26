@@ -169,9 +169,7 @@ header{
 /* media celular*/
 
 @media(width >=300px){
-  .carrousel{
-    height: 25vh;
-  }
+  
     img{
       height: 40vh;
     }
@@ -179,9 +177,6 @@ header{
 
 /* media par tablet */
 @media(width >=768px){
-  .carrousel{
-    height: 17vh;
-  }
     img{
       height: 50vh;
     }
