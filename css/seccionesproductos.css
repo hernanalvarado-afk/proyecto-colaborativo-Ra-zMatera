@@ -9,3 +9,42 @@
   --color-titulo: #2b2118;
   --color-secundario: #9e5a32;
 }
+.container{
+    .titulo{
+        font-family: var(--font-titulos);
+        color: var(--color-titulo);
+        font-weight: bold;
+        font-size: 30px;
+    }
+    .subtitulo{
+        font-family: var(--font-texto);
+        font-size: 20px;
+        color: var(--color-titulo);
+        border-bottom: 1px solid var(--color-titulo);
+        padding: 6px;
+    }
+
+    .card-body{
+        background-color: var(--color-principal);
+        color: var(--color-titulo);
+        h3{
+            font-family: var(--font-titulos);
+        }
+        h5{
+            font-family: var(--font-texto);
+        }
+        .texto{
+            font-family: var(--font-texto);
+        }
+        .partecompra{
+            background-color: var(--bg);
+            p{
+                color: var(--color-secundario);
+                font-family: var(--font-texto);
+            }
+            a{
+                background-color: var(--colo-boton);
+            }
+        }
+    }
+}
