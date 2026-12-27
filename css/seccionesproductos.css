@@ -31,12 +31,16 @@
         
         h3{
             font-family: var(--font-titulos);
+            font-size: 20px;
         }
         h5{
             font-family: var(--font-texto);
+            font-size: 15px;
+            color: var(--color-secundario);
         }
         .texto{
             font-family: var(--font-texto);
+            font-size: 13px;
         }
         .partecompra{
             background-color: var(--bg);
