@@ -41,9 +41,12 @@
             p{
                 color: var(--color-secundario);
                 font-family: var(--font-texto);
+                padding-left: 8px;
             }
             a{
                 background-color: var(--colo-boton);
+                 font-family: var(--font-texto);
+                 font-weight: bold;
             }
         }
     }
