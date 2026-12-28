@@ -35,7 +35,10 @@ main {
   font-weight: 800;
 }
  }
+
+ 
  /* seccion tarjetas */
+
  .nombre-sets{
   display: flex;
   justify-content: start;
@@ -68,6 +71,8 @@ main {
   .boton-comprar{
     background-color: var(--colo-boton);
   }
+
+
 /* seccion de preguntas frecuentes */
   .seccion-preguntasfrec{
     padding: 80px 30px 20px 30px;
