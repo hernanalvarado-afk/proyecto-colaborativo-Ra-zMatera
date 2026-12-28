@@ -21,6 +21,7 @@
       href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
     />
     <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/seccionesproductos.css">
     <title>Raiz Matera</title>
   </head>
   <body>
@@ -67,19 +68,197 @@
         <section
           class="container d-flex flex-column flex-lg-row justify-content-center mb-3 gap-2 gap-lg-4 px-3"
         >
-          <button type="button" class="btn btn-light botones">inicio</button>
-          <button type="button" class="btn btn-light botones">
-            Materas y Termos
-          </button>
-          <button type="button" class="btn btn-light botones">Mates</button>
-          <button type="button" class="btn btn-light botones">Bombillas</button>
+          <a href="./index.html" class="btn btn-light botones"
+            >Inicio</a
+          >
+          <a href="./pages/materasytermos.html" class="btn btn-light botones"
+            >Materas y termos</a
+          >
+          <a href="./pages/mates.html" class="btn btn-light botones">Mates</a>
+          <a href="./pages/bombillas.html" class="btn btn-light botones">Bombillas</a>
           <button type="button" class="btn btn-light botones">Ubicación</button>
         </section>
       </div>
     </header>
     <!-- FIN DEL NAVBAR -->
     <main>
-      <section class="seccion-preguntasfrec">
+      <!-- sección banner -->
+       <div id="carouselExampleRide" class="carousel slide" data-bs-ride="true">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="./assets/images/image_1.png" class="d-block w-100" alt="...">
+      <div class="px-2 carousel-caption  d-md-block  rounded-4 text-start carrousel">
+              <span class="badge mb-3 edición">Edición Navideña</span>
+              <h5 class="Titulo-set text-uppercase p-3 p-md-4, fs-4 fs-lg-2 bottom-0 start-0 end-0 ">tradición en cada cebada</h5>
+              <p class="text-white d-none d-md-block d-lg-block">
+                 Set materos completos con matera de cuero, termo térmico, mate imperial y bombillas de alpaca listos para el arbolito.  
+              </p>
+              <div class="d-flex px-2">
+                <!-- <button type="button" class="btn boton-gradiente-banner d-none d-md-block d-lg-block">Ver combos navideños</button> -->
+                <button type="button"
+                        class="btn btn-outline-light btn-sm btn-md-lg"
+                        data-bs-toggle="modal"
+                        data-bs-target="#">VER COMBOS NAVIDEÑOS</button>
+              </div>
+            </div>
+    </div>
+    <div class="carousel-item">
+      <img src="./assets/images/image_2.png" class="d-block w-100" alt="...">
+      <div class="px-2 carousel-caption  d-md-block  rounded-4 text-start carrousel">
+              <span class="badge mb-3 edición">Artesania Argentina</span>
+              <h5 class="Titulo-set text-uppercase p-3 p-md-4, fs-4 fs-lg-2 bottom-0 start-0 end-0 ">EL MATE TE ACOMPAÑA SIEMPRE</h5>
+              <p class="text-white d-none d-md-block d-lg-block">
+                 Mates imperiales, camioneros y de calabaza seleccionada, hechos a mano con virolas de alpaca y cuero vaqueta.
+              </p>
+              <div class="d-flex">
+                <!-- <button type="button" class="btn boton-gradiente-banner d-none d-md-block d-lg-block">Ver combos navideños</button> -->
+                <button type="button"
+                        class="btn btn-outline-light btn-sm btn-md-lg"
+                        data-bs-toggle="modal"
+                        data-bs-target="#">VER MATES</button>
+              </div>
+            </div>
+
+    </div>
+    <div class="carousel-item">
+      <img src="./assets/images/image_3.png" class="d-block w-100" alt="...">
+      <div class=" px-2 carousel-caption  d-md-block  rounded-4 text-start carrousel">
+              <span class="badge mb-3 edición">Listo para viajar</span>
+              <h5 class="Titulo-set text-uppercase p-3 p-md-4, fs-4 fs-lg-2 bottom-0 start-0 end-0 ">LLEVA TU RITUAL A DONDE VAYAS</h5>
+              <p class="text-white d-none d-md-block d-lg-block">
+                 Termos de acero inoxidable y materas de cuero diseñadas para acompañarte en cada ruta y aventura.
+              </p>
+              <div class="d-flex">
+                <!-- <button type="button" class="btn boton-gradiente-banner d-none d-md-block d-lg-block">Ver combos navideños</button> -->
+                <button type="button"
+                        class="btn btn-outline-light btn-sm btn-md-lg"
+                        data-bs-toggle="modal"
+                        data-bs-target="#">VER TERMOS Y MATERAS</button>
+              </div>
+            </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+       <!-- fin del banner -->
+<!-- seccion sets, mates, bombillas -->
+    <section class="container">
+      <h1 class="titulo-cards">Materas y Termos</h1>
+      <div class="row justify-content-center">
+          <article class="col-12 col-sm-10 col-md-5 col-lg-4 fondo-card">
+            <div class="card tarjeta-sets h-100 pb-4">
+             <img src="./assets/images/image_3.png" class="card-img-top" alt="set matero">
+              <span class="tarjeta-badge">NUEVO</span>
+             <div class="card-body ps-3">
+                <h4 class="fw-bold d-flex justify-content-start text-dark">Combo Pampeano</h4>
+                <span class="text-cards">Matera cuero suela, termo 1L verde oliva, mate imperial y bombilla alpaca</span>
+              </div>
+              <div class="d-flex justify-content-start gap-3 ps-3 flex-wrap ">
+                <span class="py-2 text-dark">$ 89.500</span><span class="btn btn-outline-light boton-comprar">comprar</span>
+              </div>
+            </div>
+          </article>
+          <article class="col-12 col-sm-10 col-md-5 col-lg-4 fondo-card">
+            <div class="card tarjeta-sets h-100 pb-4">
+             <img src="./assets/images/image_4.png" class="card-img-top" alt="set matero">
+              <span class="tarjeta-badge">NUEVO</span>
+             <div class="card-body ps-3">
+                <h4 class="fw-bold d-flex justify-content-start text-dark">Combo Criollo</h4>
+                <span class="text-cards">Matero marrón oscuro, termo acero cepillado 1L, torpedo coñac y pico de loro</span>
+              </div>
+              <div class="d-flex justify-content-start gap-3 ps-3 flex-wrap">
+                <span class="py-2 text-dark">$ 84.200</span><span class="btn btn-outline-light boton-comprar">comprar</span>
+              </div>
+            </div>
+          </article>
+      </div>
+      </section>
+        <div class="botonvermas d-flex justify-content-center my-3">
+          <a href="./pages/materasytermos.html" class="btn btn-outline-dark"> <i class=" bi bi-plus"></i> Ver Más</a>
+        </div>
+      </section>
+    </section> 
+<section class="container">
+      <h1 class="titulo-cards">Mates</h1>
+      <div class="row justify-content-center">
+          <article class="col-12 col-sm-10 col-md-5 col-lg-4 fondo-card">
+            <div class="card tarjeta-sets h-100 pb-4">
+             <img src="./assets/images/image_11.png" class="card-img-top" alt="set matero">
+              <span class="tarjeta-badge">NUEVO</span>
+             <div class="card-body ps-3">
+                <h4 class="fw-bold d-flex justify-content-start text-dark">Mate Imperial Cuero</h4>
+                <span class="text-cards">Calabaza gruesa forrada en vaqueta coñac con virola cincelada de alpaca</span>
+              </div>
+              <div class="d-flex justify-content-start gap-3 ps-3 flex-wrap ">
+                <span class="py-2 text-dark">$ 34.500</span><span class="btn btn-outline-light boton-comprar">comprar</span>
+              </div>
+            </div>
+          </article>
+          <article class="col-12 col-sm-10 col-md-5 col-lg-4 fondo-card">
+            <div class="card tarjeta-sets h-100 pb-4">
+             <img src="./assets/images/image_12.png" class="card-img-top" alt="set matero">
+              <span class="tarjeta-badge">NUEVO</span>
+             <div class="card-body ps-3">
+                <h4 class="fw-bold d-flex justify-content-start text-dark">Mate Torpedo Uruguayo</h4>
+                <span class="text-cards">Formato Ergonòmico en cuero café oscuro con costura fina y virola de acero</span>
+              </div>
+              <div class="d-flex justify-content-start gap-3 ps-3 flex-wrap">
+                <span class="py-2 text-dark">$ 29.800</span><span class="btn btn-outline-light boton-comprar">comprar</span>
+              </div>
+            </div>
+          </article>
+      </div>
+      </section>
+        <div class="botonvermas d-flex justify-content-center my-3">
+          <a href="./pages/mates.html" class="btn btn-outline-dark"> <i class=" bi bi-plus"></i> Ver Más</a>
+        </div>
+      </section>
+    </section>
+    <section class="container">
+      <h1 class="titulo-cards">Bombillas</h1>
+      <div class="row justify-content-center">
+          <article class="col-12 col-sm-10 col-md-5 col-lg-4 fondo-card">
+            <div class="card tarjeta-sets h-100 pb-4">
+             <img src="./assets/images/image_15.png" class="card-img-top" alt="set matero">
+              <span class="tarjeta-badge">NUEVO</span>
+             <div class="card-body ps-3">
+                <h4 class="fw-bold d-flex justify-content-start text-dark">Pico de Loro Alpaca</h4>
+                <span class="text-cards">Alpaca alemana con filtro cuchara microperforado y cuello labrado</span>
+              </div>
+              <div class="d-flex justify-content-start gap-3 ps-3 flex-wrap ">
+                <span class="py-2 text-dark">$ 18.400</span><span class="btn btn-outline-light boton-comprar">comprar</span>
+              </div>
+            </div>
+          </article>
+          <article class="col-12 col-sm-10 col-md-5 col-lg-4 fondo-card">
+            <div class="card tarjeta-sets h-100 pb-4">
+             <img src="./assets/images/image_16.png" class="card-img-top" alt="set matero">
+              <span class="tarjeta-badge">NUEVO</span>
+             <div class="card-body ps-3">
+                <h4 class="fw-bold d-flex justify-content-start text-dark">Chata Cincelada</h4>
+                <span class="text-cards">Caño plano de alpaca con anillo de bronce y filtro desmontable fácil de limpiar</span>
+              </div>
+              <div class="d-flex justify-content-start gap-3 ps-3 flex-wrap">
+                <span class="py-2 text-dark">$ 16.900</span><span class="btn btn-outline-light boton-comprar">comprar</span>
+              </div>
+            </div>
+          </article>
+      </div>
+      </section>
+        <div class="botonvermas d-flex justify-content-center my-3">
+          <a href="./pages/error404.html" class="btn btn-outline-dark"> <i class=" bi bi-plus"></i> Ver Más</a>
+        </div>
+      </section>
+    </section>
+<!-- seccion preguntas frecuentes -->
+    <section class="seccion-preguntasfrec">
         <h2 class="text-center apartadopreguntas">Preguntas frecuentes</h2>
         <article class="contenedor-acordeon">
           <div class="accordion" id="accordionExample">
