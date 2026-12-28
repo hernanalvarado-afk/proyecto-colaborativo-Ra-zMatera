@@ -1,5 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Lora:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
-
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
 :root {
     --font-titulos: 'Lora', serif;
     --font-texto: 'Plus Jakarta Sans', sans-serif;
@@ -13,10 +12,36 @@
 body{
     display: flex;
     flex-direction: column;
-    height: 100vh;
+    justify-content: center; 
+    align-items: center;     
+    min-height: 100vh;
+   background-color: #EAE3D5;
 }
 
-main{
-    flex-grow: 1;
+.seccion-error{
+    font-family: "Bebas Neue", sans-serif;
+    letter-spacing: 2px;
+    h3{
+        font-size: 45px;
+    }
+    h1{
+        font-size: 8rem;
+        color: #9E5A32;
+    }
+    p{
+        font-size: 30px;
+    }
+    a{
+        font-size: 20px;
+        text-decoration: none;
+        background-color: #4A6B41;
+        color: #EAE3D5;
+        padding: 15px;
+        border-radius: 25px;
+    }
+}
+
+.emoji i{
+    font-size: 9rem;
 }
 
