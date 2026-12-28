@@ -36,6 +36,43 @@ main {
 }
  }
 
+ 
+ /* seccion tarjetas */
+
+ .nombre-sets{
+  display: flex;
+  justify-content: start;
+  font-family: var(--font-texto);
+
+ }
+.tarjeta-sets{
+  background-color: var(--color-principal);
+}
+.titulo-cards{
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  color: var(--color-titulo);
+  font-family: var(--font-titulos);
+}
+  .tarjeta-badge{
+        position: absolute;
+        top: 15px;
+        right: 15px;
+        background-color: red;
+        padding: 5px ;
+        border-radius: 5px;
+        color: white;
+        font-weight: 700;
+    }
+  .text-cards{
+    color: var(--color-secundario);
+  }
+  .boton-comprar{
+    background-color: var(--colo-boton);
+  }
+
+
 /* seccion de preguntas frecuentes */
   .seccion-preguntasfrec{
     padding: 80px 30px 20px 30px;
